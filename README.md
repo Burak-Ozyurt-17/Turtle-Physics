@@ -1,4 +1,4 @@
-# PHYSICS SIMULATION by Burak_17
+# Turtle Physics Simulation
 
 This is an experimental project with a main goal of creating an accurate
 physics simulation with built-in turtle package. This project is designed 
