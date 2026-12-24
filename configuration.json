@@ -1,0 +1,56 @@
+{
+  "gravity": true,
+  "active_label": "velocity",
+  "entities": [
+    {
+      "mass": 1,
+      "label": "Normal Ball",
+      "shape": "circle",
+      "size": [2, 2],
+      "color": "red",
+      "velocity": { "magnitude": 20, "direction": 0 },
+      "elasticity": 0.5,
+      "initial_pos": [-200, 0]
+    },
+    {
+      "mass": 10,
+      "label": "Heavy Ball",
+      "shape": "circle",
+      "size": [3, 3],
+      "color": "lime",
+      "velocity": { "magnitude": 30, "direction": 1.5 },
+      "elasticity": 0.3,
+      "initial_pos": [0, 0]
+    },
+    {
+      "mass": 3,
+      "label": "Falling Ball",
+      "shape": "circle",
+      "size": [2, 2],
+      "color": "cyan",
+      "velocity": { "magnitude": 0, "direction": 0 },
+      "elasticity": 0.8,
+      "initial_pos": [250, 300]
+    },
+    {
+      "mass": 2,
+      "label": "Thrown Ball",
+      "shape": "circle",
+      "size": [2, 2],
+      "color": "orange",
+      "velocity": { "magnitude": 30, "direction": 1.0 },
+      "elasticity": 0.9,
+      "initial_pos": [-300, -300]
+    },
+    {
+      "mass": 2,
+      "label": "Fast Ball",
+      "shape": "circle",
+      "size": [1.5, 1.5],
+      "color": "magenta",
+      "velocity": { "magnitude": 25, "direction": 3.14159 },
+      "elasticity": 1,
+      "initial_pos": [300, -150]
+    }
+  ]
+}
